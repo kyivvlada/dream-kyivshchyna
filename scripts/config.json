@@ -1,0 +1,13 @@
+{
+  "_comment": "Налаштування збору даних. Змінювати не обов’язково.",
+  "apiEnabled": true,
+  "apiBase": "https://public-api.dream.gov.ua",
+  "timeoutSec": 30,
+  "retries": 3,
+  "maxPages": 500,
+  "maxPortfolioDropShare": 0.25,
+  "regionName": "Київська область",
+  "regionPortfolioUrl": "https://dream.gov.ua/ua/region/3098/spp",
+  "excludedFilterUrl": "https://dream.gov.ua/ua/region/3098/spp?filter%5Bexportfolio%5D=1",
+  "apiDocsUrl": "https://github.com/open-contracting/dream-api-docs"
+}

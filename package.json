@@ -1,0 +1,31 @@
+{
+  "name": "proekty-kyivshchyny",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Моніторинг Єдиного проєктного портфеля публічних інвестицій Київської області в DREAM",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "collect": "python3 scripts/collect.py",
+    "test:data": "python3 -m unittest discover -s scripts/tests -v"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "d3-hierarchy": "3.1.2",
+    "d3-selection": "3.0.0",
+    "d3-transition": "3.0.1",
+    "d3-zoom": "3.0.0",
+    "html-to-image": "1.11.13",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

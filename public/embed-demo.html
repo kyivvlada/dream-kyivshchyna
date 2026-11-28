@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест вбудовування — Проєкти Київщини</title>
+<style>
+  body{margin:0;font:17px/1.6 Georgia,"Times New Roman",serif;color:#1d1d1f;background:#fff}
+  .article{max-width:760px;margin:0 auto;padding:32px max(16px,4vw) 64px}
+  h1{font:700 34px/1.15 Georgia,serif;margin:0 0 12px} h2{font:700 22px/1.25 Georgia,serif;margin:40px 0 8px}
+  .kicker{font:600 13px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b42318}
+  figure{margin:16px 0} figcaption{font:13px/1.4 system-ui,sans-serif;color:#666;margin-top:6px}
+</style></head>
+<body><article class="article">
+<p class="kicker">Тестова сторінка</p>
+<h1>Вбудовані візуалізації «Проєктів Київщини» всередині статті</h1>
+<p>Ця сторінка імітує матеріал на сторонньому сайті. Нижче три компоненти, вставлені тим самим кодом, що його генерує пункт «Вбудувати на сайт» у меню «⋯».</p>
+<h2>1. Графік (JavaScript-код, висота підлаштовується сама)</h2>
+<figure><div data-dream-kyiv-embed="index.html#embed-overviewSectorBudget-o7b2276223a312c2266223a7b7d2c226f223a7b7d7d" style="width:100%;max-width:100%"></div>
+<script>
+(function () {
+  var box = document.currentScript.previousElementSibling;
+  var f = document.createElement("iframe");
+  f.src = box.getAttribute("data-dream-kyiv-embed");
+  f.title = "Бюджет за галузями";
+  f.loading = "lazy";
+  f.allow = "fullscreen";
+  f.setAttribute("allowfullscreen", "");
+  f.style.cssText = "border:0;width:100%;display:block;height:480px";
+  box.appendChild(f);
+  window.addEventListener("message", function (e) {
+    if (e.source === f.contentWindow && e.data && e.data.type === "dream-kyiv-embed" && e.data.height) {
+      f.style.height = Math.ceil(e.data.height) + "px";
+    }
+  });
+})();
+</script>
+<figcaption>Динамічний режим: після оновлення сайту графік показує найновіший зріз.</figcaption></figure>
+<h2>2. Таблиця (iframe, фіксована висота)</h2>
+<figure><iframe src="index.html#embed-hromadyRanking-o7b2276223a312c2266223a7b7d2c226f223a7b227468656d65223a226c69676874227d7d" title="Рейтинг громад" width="100%" height="620" style="border:0;width:100%;max-width:100%;height:620px;display:block" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+<figcaption>Сортування, пошук, картки проєктів.</figcaption></figure>
+<h2>3. Інтерактивна карта громад (JavaScript-код)</h2>
+<figure><div data-dream-kyiv-embed="index.html#embed-hromadyMap-o7b2276223a312c2266223a7b226d6574726963223a22636f756e74227d2c226f223a7b226d6f6465223a22686973746f726963616c222c226461746531223a22323032362d31302d3032222c226c6162656c73223a747275657d7d" style="width:100%;max-width:100%"></div>
+<script>
+(function () {
+  var box = document.currentScript.previousElementSibling;
+  var f = document.createElement("iframe");
+  f.src = box.getAttribute("data-dream-kyiv-embed");
+  f.title = "Карта громад Київщини";
+  f.loading = "lazy";
+  f.allow = "fullscreen";
+  f.setAttribute("allowfullscreen", "");
+  f.style.cssText = "border:0;width:100%;display:block;height:480px";
+  box.appendChild(f);
+  window.addEventListener("message", function (e) {
+    if (e.source === f.contentWindow && e.data && e.data.type === "dream-kyiv-embed" && e.data.height) {
+      f.style.height = Math.ceil(e.data.height) + "px";
+    }
+  });
+})();
+</script>
+<figcaption>Історичний режим: зафіксовано на 02.10.2026, показник — кількість проєктів.</figcaption></figure>
+</article></body></html>

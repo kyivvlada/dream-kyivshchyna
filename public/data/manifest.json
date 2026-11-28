@@ -1,0 +1,21 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-10-02",
+   "file": "snapshots/2026-10-02.json",
+   "source": "excel:Kyiv_region_DREAM_2026-10-02.xlsx",
+   "included": 349,
+   "excluded": 71,
+   "budgetIncluded": 30700721202
+  }
+ ],
+ "imports": [
+  {
+   "file": "Kyiv_region_DREAM_2026-10-02.xlsx",
+   "sha256": "ab3ad0e13cd678d4d87335c80021885d4e07fca3ba53662c2e048ee185ec0fa1",
+   "date": "2026-10-02",
+   "importedAt": "2026-11-27T16:27:09Z"
+  }
+ ],
+ "geo": "geo/kyiv-oblast.json"
+}
