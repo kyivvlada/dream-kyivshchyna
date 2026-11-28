@@ -1,10 +1,18 @@
 {
- "lastSuccess": "2026-11-27T16:27:09Z",
- "lastAttempt": "2026-11-27T16:27:09Z",
- "lastResult": "ok",
+ "lastSuccess": "2026-11-28T00:38:46Z",
+ "lastAttempt": "2026-11-28T00:38:46Z",
+ "lastResult": "partial",
  "messages": [
-  "Базовий зріз 02.10.2026 імпортовано з файлу Kyiv_region_DREAM_2026-10-02.xlsx.",
-  "API DREAM ще не перевірявся: перша перевірка відбудеться під час першого запуску на GitHub."
+  "Нових Excel-файлів у теці input/ немає.",
+  "API: отримано 16173 проєктів, але жодного з портфеля Київщини за кодом DREAM. Можливо, цей API не містить проєктів ЄПП; сайт працює на даних Excel."
  ],
- "api": null
+ "api": {
+  "checkedAt": "2026-11-28T00:38:23Z",
+  "ok": false,
+  "base": "https://public-api.dream.gov.ua",
+  "listed": 16173,
+  "matched": 0,
+  "error": "у переліку API не знайдено жодного проєкту портфеля за кодом DREAM",
+  "lastOk": null
+ }
 }
