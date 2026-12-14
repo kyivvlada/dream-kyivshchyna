@@ -1,13 +1,13 @@
 {
- "lastSuccess": "2026-12-07T06:31:49Z",
- "lastAttempt": "2026-12-07T06:31:49Z",
+ "lastSuccess": "2026-12-14T07:14:25Z",
+ "lastAttempt": "2026-12-14T07:14:25Z",
  "lastResult": "partial",
  "messages": [
   "Нових Excel-файлів у теці input/ немає.",
   "API: отримано 16173 проєктів, але жодного з портфеля Київщини за кодом DREAM. Можливо, цей API не містить проєктів ЄПП; сайт працює на даних Excel."
  ],
  "api": {
-  "checkedAt": "2026-12-07T06:31:33Z",
+  "checkedAt": "2026-12-14T07:14:09Z",
   "ok": false,
   "base": "https://public-api.dream.gov.ua",
   "listed": 16173,
